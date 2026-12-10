@@ -1,0 +1,15 @@
+{
+  "build": "ugqy-072897",
+  "stack": [
+    "ruby",
+    "bash",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 176,
+  "rev": "mjp6-78ae"
+}
