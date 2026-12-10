@@ -1,0 +1,2 @@
+# Standard library only. No third-party packages.
+# avx7-3aa5
